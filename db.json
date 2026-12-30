@@ -1,0 +1,56 @@
+{
+  "resumes": [
+    {
+      "fullName": "Sujith K V",
+      "location": "defrg",
+      "job": "Data Analyst",
+      "email": "sujithkvdeveloper@gmail.com",
+      "contact": "gfder",
+      "linkedin": "fdgbs",
+      "github": "fdgb",
+      "degree": "fgd",
+      "college": "dfgs",
+      "year": "dfgs",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": "IO9bV75Td3E"
+    }
+  ],
+  "downloads": [
+    {
+      "timeStamp": "12/28/2026,3:37:29 PM",
+      "resumeImg": "https://res.cloudinary.com/qcyynco6/image/upload/v1798452448/f7iextjoqg7puxssw7eh.png",
+      "resumeId": null,
+      "jobRole": "Full Stack Developer",
+      "id": "66tMtc_JMII"
+    },
+    {
+      "timeStamp": "12/29/2026,8:31:33 PM",
+      "resumeImg": "https://res.cloudinary.com/qcyynco6/image/upload/v1798556491/dfi8mliaxgzguz0optc7.png",
+      "resumeId": null,
+      "jobRole": "DevOps Engineer",
+      "id": "WyKBJ65M3Rc"
+    },
+    {
+      "timeStamp": "12/29/2026,8:41:23 PM",
+      "resumeImg": "https://res.cloudinary.com/qcyynco6/image/upload/v1798557081/f9qdmctf2xcs2j3xmnza.png",
+      "resumeId": "IO9bV75Td3E",
+      "jobRole": "Data Analyst",
+      "id": "R8I1Z55GHW0"
+    },
+    {
+      "timeStamp": "12/29/2026,10:27:26 PM",
+      "resumeImg": "https://res.cloudinary.com/qcyynco6/image/upload/v1798563445/fwns0wezlc9ifjv6yorb.png",
+      "resumeId": "IO9bV75Td3E",
+      "jobRole": "Data Analyst",
+      "id": "8rjRywoVtpg"
+    }
+  ]
+}
